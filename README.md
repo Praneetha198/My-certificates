@@ -14,6 +14,14 @@ Welcome to my certification repository! This repository showcases my learning jo
 - Certificate: Data Science with Python
 - Certificate File: `Microsoft/Data-Science-with-Python.pdf`
 
+### 3. Microsoft Learn – Data Analyst
+- Issuing Organization: Microsoft
+- Learning Platform: Microsoft Learn
+- Certificate: Data Analyst
+- Certificate File: `Microsoft/Data-Analyst.pdf`
+
+
+
 ## 👩‍💻 About Me
 
 - B.Tech CSE – Data Science Student
